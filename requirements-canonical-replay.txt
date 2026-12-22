@@ -1,7 +1,7 @@
 # Critical offline replay pins; install in a separate provisioned runtime.
 # These pins are not a complete clean-install deployment lock.
 torch==2.6.0
-transformers==5.2.0
+transformers==5.25.0
 sentence-transformers==5.2.0
 huggingface-hub==1.33.0
 numpy==2.4.4
