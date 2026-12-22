@@ -2,7 +2,7 @@
 # These pins are not a complete clean-install deployment lock.
 torch==2.6.0
 transformers==5.2.0
-sentence-transformers==5.2.0
+sentence-transformers==5.6.0
 huggingface-hub==1.33.0
 numpy==2.4.4
 tokenizers==0.22.2
