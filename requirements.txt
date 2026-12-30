@@ -1,6 +1,6 @@
 # Evaluation/contributor dependencies; not the API container runtime profile.
 requests>=2.31.0
-sentence-transformers>=2.3.1
+sentence-transformers>=5.6.0
 numpy>=1.26.0,<2.0.0
 spacy>=3.7.0
 diagrams>=0.23.0
