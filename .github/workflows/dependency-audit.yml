@@ -30,5 +30,8 @@ jobs:
         python -m pip install pip-audit
 
     - name: Audit Python dependency manifests
+      # CVE-2026-137940 (low): pillow ImageMath overflow. Fixed in 13.1.0, which is
+      # not released yet; pillow arrives through nemoguardrails and is not imported
+      # here. Remove this exception once 13.1.0 is on PyPI.
       run: |
-        pip-audit -r requirements.txt -r requirements-api.txt -r requirements-ci.txt
+        pip-audit -r requirements.txt -r requirements-api.txt -r requirements-ci.txt --ignore-vuln CVE-2026-137940
